@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voter Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+<nav>
+  <a href="register.html">Register</a> |
+  <a href="candidates.html">Candidates</a> |
+  <a href="add-candidate.html">Add Candidate</a> |
+  <a href="vote.html">Vote</a> |
+  <a href="results.html">Results</a>
+</nav>
+<hr>
+
+
+<h2>Voter Registration</h2>
+
+<label>Name:</label><br>
+<input type="text" id="name"><br><br>
+
+<label>Email:</label><br>
+<input type="email" id="email"><br><br>
+
+<label>Age:</label><br>
+<input type="number" id="age"><br><br>
+
+<button class="btn btn-primary" onclick="registerVoter()">Register</button>
+
+<p id="message"></p>
+</div>
+
+<script src="register.js"></script>
+</body>
+</html>

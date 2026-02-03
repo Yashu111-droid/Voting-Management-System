@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Candidate</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+<nav>
+  <a href="register.html">Register</a> |
+  <a href="candidates.html">Candidates</a> |
+  <a href="add-candidate.html">Add Candidate</a> |
+  <a href="vote.html">Vote</a> |
+  <a href="results.html">Results</a>
+</nav>
+
+<hr>
+
+<h2>Add Candidate</h2>
+
+<!-- ❗ NO form action, NO redirect -->
+<label>Candidate Name:</label><br>
+<input type="text" id="name"><br><br>
+
+<label>Party:</label><br>
+<input type="text" id="party"><br><br>
+
+<!-- ❗ type="button" is VERY IMPORTANT -->
+<button type="button" onclick="addCandidate()">Add Candidate</button>
+
+<p id="message"></p>
+</div>
+
+<script src="add-candidate.js"></script>
+</body>
+</html>

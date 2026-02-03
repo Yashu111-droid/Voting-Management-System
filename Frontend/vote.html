@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cast Vote</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<body>
+
+<div class="container">
+<nav>
+  <a href="register.html">Register</a> |
+  <a href="candidates.html">Candidates</a> |
+  <a href="add-candidate.html">Add Candidate</a> |
+  <a href="vote.html">Vote</a> |
+  <a href="results.html">Results</a>
+</nav>
+<hr>
+
+<h2>Cast Your Vote</h2>
+
+<label>Voter ID:</label><br>
+<input type="number" id="voterId"><br><br>
+
+<label>Candidate ID:</label><br>
+<input type="number" id="candidateId"><br><br>
+
+<button class="btn btn-primary" onclick="castVote()">Submit Vote</button>
+
+<p id="message"></p>
+</div>
+
+<script src="vote.js"></script>
+</body>
+</html>
